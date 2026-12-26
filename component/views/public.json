@@ -1,0 +1,391 @@
+{
+  "presentationVersion": 4,
+  "title": "@l10n:view.public.name",
+  "accessibility": "@l10n:view.public.name",
+  "emptyState": "@l10n:empty",
+  "errorState": "@l10n:public.error",
+  "state": {
+    "style": "apa",
+    "collection": "",
+    "collectionStart": "",
+    "query": "",
+    "doi": "",
+    "tag": "",
+    "start": ""
+  },
+  "dataSources": [
+    {
+      "id": "collections",
+      "operation": "publiccollections",
+      "name": "@l10n:act.collections",
+      "input": {
+        "start": "$state.collectionStart"
+      }
+    },
+    {
+      "id": "search",
+      "operation": "publicsearch",
+      "name": "@l10n:act.search",
+      "input": {
+        "doi": "$state.doi",
+        "tag": "$state.tag",
+        "collection": "$state.collection",
+        "start": "$state.start",
+        "search": "$state.query"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "item",
+      "operation": "publicitem",
+      "name": "@l10n:act.item",
+      "input": {
+        "resource": "$row.resource",
+        "id": "$row.id",
+        "style": "$state.style"
+      }
+    }
+  ],
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "binding",
+              "title": "@l10n:binding"
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "@l10n:field.library"
+                },
+                {
+                  "type": "text",
+                  "source": "search",
+                  "fields": [
+                    "library"
+                  ],
+                  "columns": {
+                    "library": {
+                      "label": "@l10n:field.library"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "picker",
+              "id": "collection",
+              "title": "@l10n:field.collection",
+              "source": "collections",
+              "fields": [
+                "id",
+                "title"
+              ]
+            },
+            {
+              "type": "input",
+              "id": "collectionStart",
+              "title": "@l10n:field.collectionStart"
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "@l10n:field.next"
+                },
+                {
+                  "type": "text",
+                  "source": "collections",
+                  "fields": [
+                    "next"
+                  ],
+                  "columns": {
+                    "next": {
+                      "label": "@l10n:field.next"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "search",
+              "id": "query",
+              "title": "@l10n:field.query"
+            },
+            {
+              "type": "input",
+              "id": "doi",
+              "title": "@l10n:field.doi"
+            },
+            {
+              "type": "input",
+              "id": "tag",
+              "title": "@l10n:field.tag"
+            },
+            {
+              "type": "input",
+              "id": "start",
+              "title": "@l10n:field.start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "@l10n:search.tip"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "text",
+              "text": "@l10n:field.status"
+            },
+            {
+              "type": "text",
+              "source": "search",
+              "fields": [
+                "status"
+              ],
+              "columns": {
+                "status": {
+                  "label": "@l10n:field.status"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "text",
+              "text": "@l10n:field.checked"
+            },
+            {
+              "type": "text",
+              "source": "search",
+              "fields": [
+                "checked"
+              ],
+              "columns": {
+                "checked": {
+                  "label": "@l10n:field.checked",
+                  "format": "dateTime",
+                  "timeZone": "local"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "text",
+              "text": "@l10n:field.next"
+            },
+            {
+              "type": "text",
+              "source": "search",
+              "fields": [
+                "next"
+              ],
+              "columns": {
+                "next": {
+                  "label": "@l10n:field.next"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "fields": [
+        "title",
+        "creators",
+        "date",
+        "doi",
+        "journal",
+        "tags",
+        "collections",
+        "added",
+        "updated",
+        "kind",
+        "id",
+        "version",
+        "link",
+        "resource"
+      ],
+      "columns": {
+        "title": {
+          "label": "@l10n:field.title"
+        },
+        "creators": {
+          "label": "@l10n:field.creators"
+        },
+        "date": {
+          "label": "@l10n:field.date"
+        },
+        "doi": {
+          "label": "@l10n:field.doi",
+          "detail": true
+        },
+        "journal": {
+          "label": "@l10n:field.journal",
+          "detail": true
+        },
+        "tags": {
+          "label": "@l10n:field.tags",
+          "detail": true
+        },
+        "collections": {
+          "label": "@l10n:field.collections",
+          "detail": true
+        },
+        "added": {
+          "label": "@l10n:field.added",
+          "format": "dateTime",
+          "timeZone": "local",
+          "detail": true
+        },
+        "updated": {
+          "label": "@l10n:field.updated",
+          "format": "dateTime",
+          "timeZone": "local",
+          "detail": true
+        },
+        "kind": {
+          "label": "@l10n:field.kind",
+          "detail": true
+        },
+        "id": {
+          "label": "@l10n:field.id",
+          "detail": true
+        },
+        "version": {
+          "label": "@l10n:field.version",
+          "detail": true
+        },
+        "link": {
+          "label": "@l10n:field.link",
+          "detail": true
+        },
+        "resource": {
+          "label": "@l10n:field.resource",
+          "detail": true
+        }
+      },
+      "source": "search",
+      "title": "@l10n:act.search",
+      "children": [
+        {
+          "type": "picker",
+          "id": "style",
+          "title": "@l10n:field.style",
+          "options": [
+            "apa",
+            "chicago-note-bibliography",
+            "modern-language-association",
+            "ieee",
+            "vancouver",
+            "bibtex",
+            "ris"
+          ],
+          "optionLabels": [
+            "@l10n:style.apa",
+            "@l10n:style.chicago-note-bibliography",
+            "@l10n:style.modern-language-association",
+            "@l10n:style.ieee",
+            "@l10n:style.vancouver",
+            "@l10n:style.bibtex",
+            "@l10n:style.ris"
+          ],
+          "required": true
+        },
+        {
+          "type": "button",
+          "action": "item",
+          "title": "@l10n:act.item"
+        },
+        {
+          "type": "result",
+          "fields": [
+            "citation",
+            "style",
+            "link",
+            "id",
+            "version"
+          ],
+          "columns": {
+            "citation": {
+              "label": "@l10n:field.citation"
+            },
+            "style": {
+              "label": "@l10n:field.style"
+            },
+            "link": {
+              "label": "@l10n:field.link"
+            },
+            "id": {
+              "label": "@l10n:field.id",
+              "detail": true
+            },
+            "version": {
+              "label": "@l10n:field.version",
+              "detail": true
+            }
+          },
+          "action": "item",
+          "title": "@l10n:act.item",
+          "itemsKey": "items"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "fields": [
+        "title",
+        "id",
+        "parent",
+        "link"
+      ],
+      "columns": {
+        "title": {
+          "label": "@l10n:field.title"
+        },
+        "id": {
+          "label": "@l10n:field.id"
+        },
+        "parent": {
+          "label": "@l10n:field.parent"
+        },
+        "link": {
+          "label": "@l10n:field.link",
+          "detail": true
+        }
+      },
+      "title": "@l10n:act.collections",
+      "source": "collections"
+    }
+  ]
+}

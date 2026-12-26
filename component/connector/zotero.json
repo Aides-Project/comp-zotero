@@ -1,0 +1,1451 @@
+{
+  "resources": [
+    {
+      "id": "library",
+      "type": "resource"
+    }
+  ],
+  "operations": [
+    {
+      "id": "collections",
+      "name": "Browse Zotero collections",
+      "aliases": [
+        "浏览 Zotero 分类"
+      ],
+      "description": "Check collection and parent keys. Continue with next as start.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view",
+        "agent"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "start": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 7
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "parent": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "search",
+      "name": "Search Zotero references",
+      "aliases": [
+        "查找 Zotero 书目"
+      ],
+      "description": "Search by title or creator, exact DOI separately, tag or collection key. Follow next as start on partial pages.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view",
+        "agent",
+        "widget"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "tag": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "doi": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "collection": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 8
+          },
+          "start": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 7
+          },
+          "search": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "creators": {
+                  "type": "string"
+                },
+                "doi": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "added": {
+                  "type": "string"
+                },
+                "journal": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "string"
+                },
+                "collections": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                },
+                "resource": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "item",
+      "name": "Export a Zotero citation",
+      "aliases": [
+        "导出 Zotero 引文"
+      ],
+      "description": "Get a formatted reference, BibTeX or RIS by item key. Preserve the item link.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view",
+        "agent"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 8
+          },
+          "style": {
+            "type": "string",
+            "enum": [
+              "apa",
+              "chicago-note-bibliography",
+              "modern-language-association",
+              "ieee",
+              "vancouver",
+              "bibtex",
+              "ris"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "style"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "creators": {
+                  "type": "string"
+                },
+                "doi": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "added": {
+                  "type": "string"
+                },
+                "journal": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "string"
+                },
+                "collections": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                },
+                "resource": {
+                  "type": "string"
+                },
+                "citation": {
+                  "type": "string"
+                },
+                "style": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "notes",
+      "name": "Read Zotero notes",
+      "aliases": [
+        "阅读条目笔记"
+      ],
+      "description": "Read separately granted child records of a bibliography item. No file downloads.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 8
+          },
+          "start": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 7
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "attachments",
+      "name": "Inspect attachment metadata",
+      "aliases": [
+        "查看附件元数据"
+      ],
+      "description": "Read separately granted child records of a bibliography item. No file downloads.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 8
+          },
+          "start": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 7
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "add",
+      "name": "Review new Zotero articles",
+      "aliases": [
+        "审批新增期刊论文"
+      ],
+      "description": "Create one or two journal articles. Use fields ending in 2 for the second. Review each outcome, request a separate collection edit on duplicate.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "create",
+        "outbound"
+      ],
+      "availability": [
+        "view",
+        "agent"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "collection": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 8
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "author": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "journal": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "date": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 80
+          },
+          "doi": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "title2": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 2048
+          },
+          "author2": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "journal2": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "date2": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 80
+          },
+          "doi2": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "resource",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "creators": {
+                  "type": "string"
+                },
+                "doi": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "added": {
+                  "type": "string"
+                },
+                "journal": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "string"
+                },
+                "collections": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                },
+                "resource": {
+                  "type": "string"
+                },
+                "outcome": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer"
+                },
+                "code": {
+                  "type": "integer"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "create",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "edit",
+      "name": "Review a Zotero change",
+      "aliases": [
+        "审批书目与分类修改"
+      ],
+      "description": "Supply the selected item key and version. Blank fields stay unchanged. Mode affects only the specified collection and tag.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "update",
+        "outbound"
+      ],
+      "availability": [
+        "view",
+        "agent"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "id": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 8
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          },
+          "title": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 2048
+          },
+          "date": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "journal": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "tag": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
+          },
+          "collection": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 8
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "add",
+              "remove"
+            ]
+          }
+        },
+        "required": [
+          "resource",
+          "id",
+          "version"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "creators": {
+                  "type": "string"
+                },
+                "doi": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "added": {
+                  "type": "string"
+                },
+                "journal": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "string"
+                },
+                "collections": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                },
+                "resource": {
+                  "type": "string"
+                },
+                "outcome": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "integer"
+                },
+                "code": {
+                  "type": "integer"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "update",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "refresh",
+      "name": "Sync Zotero bibliography",
+      "aliases": [
+        "增量同步书目"
+      ],
+      "description": "Sync versioned metadata and remove deleted items for the selected library.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "automation"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          }
+        },
+        "required": [
+          "resource"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "count"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "sync",
+        "action": "refresh",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    },
+    {
+      "id": "cached",
+      "name": "Search the local Zotero index",
+      "aliases": [
+        "检索已同步的本地书目"
+      ],
+      "description": "Search the authorized local snapshot only. Requires storage, automation, display and index grants.",
+      "resources": [
+        "library"
+      ],
+      "effects": [
+        "read",
+        "outbound"
+      ],
+      "availability": [
+        "view"
+      ],
+      "input": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "string",
+            "minLength": 7,
+            "maxLength": 20,
+            "format": "resource"
+          },
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "string"
+          },
+          "next": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                },
+                "checked": {
+                  "type": "string"
+                },
+                "next": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "source",
+                "library",
+                "status",
+                "checked",
+                "next"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "creators": {
+                  "type": "string"
+                },
+                "doi": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string"
+                },
+                "updated": {
+                  "type": "string"
+                },
+                "added": {
+                  "type": "string"
+                },
+                "journal": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "string"
+                },
+                "collections": {
+                  "type": "string"
+                },
+                "link": {
+                  "type": "string"
+                },
+                "resource": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "maxItems": 120
+          }
+        },
+        "required": [
+          "source",
+          "library",
+          "status",
+          "checked",
+          "next",
+          "items",
+          "summary"
+        ],
+        "additionalProperties": false
+      },
+      "execution": {
+        "adapter": "host",
+        "version": 1,
+        "capability": "service",
+        "action": "read",
+        "profile": {
+          "id": "zotero"
+        }
+      },
+      "connection": "zotero"
+    }
+  ],
+  "connections": [
+    {
+      "id": "zotero",
+      "origin": "https://api.zotero.org"
+    }
+  ]
+}

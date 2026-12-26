@@ -1,12 +1,101 @@
 {
   "schemaVersion": 1,
-  "id": "writing",
-  "name": "Writing",
+  "id": "zotero",
+  "name": "Zotero",
   "version": "1.0.0",
-  "minAidesVersion": "0.5.0",
-  "description": "Polish a paragraph while preserving its meaning.",
+  "minAidesVersion": "0.8.3",
+  "description": "Browse Zotero libraries, organize journal articles and export source-linked citations.",
   "license": "MIT",
+  "keywords": [
+    "Zotero",
+    "DOI",
+    "APA",
+    "BibTeX",
+    "journal articles",
+    "bibliography",
+    "引文",
+    "参考文献",
+    "论文",
+    "分类"
+  ],
+  "connectors": [
+    {
+      "id": "zotero",
+      "name": "Connected Zotero library",
+      "entry": "connector/zotero.json"
+    },
+    {
+      "id": "publiclibrary",
+      "name": "Public Zotero library",
+      "entry": "connector/publiclibrary.json"
+    }
+  ],
   "skills": [
-    { "id": "example", "name": "Edit prose", "entry": "skills/example/SKILL.md" }
+    {
+      "id": "zotero",
+      "name": "Organize and cite Zotero papers",
+      "entry": "skills/zotero/SKILL.md",
+      "requires": [
+        "connector:zotero"
+      ],
+      "aliases": [
+        "收录 Zotero 文献"
+      ],
+      "examples": [
+        "File this paper in my Zotero reading list.",
+        "把这篇论文加入毕业论文的待读分类，给我一份 APA 引用。"
+      ]
+    },
+    {
+      "id": "publiclibrary",
+      "name": "Cite public Zotero items",
+      "entry": "skills/publiclibrary/SKILL.md",
+      "requires": [
+        "connector:publiclibrary"
+      ],
+      "aliases": [
+        "引用公开库论文"
+      ],
+      "examples": [
+        "Cite a public Zotero item in IEEE style.",
+        "从公开库找这篇论文的 APA 引用。"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "library",
+      "name": "My library",
+      "entry": "views/library.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    },
+    {
+      "id": "public",
+      "name": "Public library",
+      "entry": "views/public.json",
+      "requires": [
+        "connector:publiclibrary"
+      ]
+    },
+    {
+      "id": "offline",
+      "name": "Offline bibliography",
+      "entry": "views/offline.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "recent",
+      "name": "Recently added",
+      "entry": "widgets/recent.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    }
   ]
 }
