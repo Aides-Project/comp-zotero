@@ -28,7 +28,7 @@
 
 ## 使用条件 {#requirements}
 
-两端均需 Aides 0.8.3 或更高版本，支持原生展示 4、service 和 sync v1、ecosystemServices v2。本地候选尚未发布。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
+两端均需 Aides 0.8.3 或更高版本，支持原生展示 4、service 和 sync v1、ecosystemServices v2。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
 
 ## 权限 {#permissions}
 
@@ -39,7 +39,7 @@
 
 ## 开发 {#development}
 
-使用 Node.js 24.12 或以上版本。按[英文开发说明](README.md#development)使用固定工具执行检查、测试、双语预览、打包与验包。仅 component/ 进入归档。在隔离工作区验证安装、撤权、回退和移除。
+使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。按[英文开发步骤](README.md#development)执行检查、测试、双语预览、打包与验包。仅 component/ 进入归档。在隔离工作区验证安装、撤权、回退和移除。
 
 ## 贡献 {#contributing}
 

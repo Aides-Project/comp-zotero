@@ -13,4 +13,4 @@
 ### Security
 
 - Use a dedicated key for private libraries. Approve notes, attachment metadata, writes, local model access and background sync separately.
-- Require Aides 0.8.3 with ecosystem services v2. Check bindings after upgrades and revoke the key in Zotero when disconnecting.
+- Require ecosystem services v2. Check bindings after upgrades and revoke the key in Zotero when disconnecting.
