@@ -1,0 +1,349 @@
+{
+  "collections": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "CDEF2345",
+        "title": "Reading",
+        "parent": "",
+        "link": "https://www.zotero.org/users/17/collections/CDEF2345"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "search": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "item": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17",
+        "citation": "Research Lab (2026). Lunar geology. Sky Research.",
+        "style": "apa"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "notes": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "CDEF2346",
+        "title": "Moon",
+        "detail": "Sketch",
+        "updated": "2026-01-03T02:05:00Z",
+        "link": "https://www.zotero.org/users/17/items/CDEF2346"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "attachments": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "CDEF2346",
+        "title": "Moon",
+        "detail": "application/pdf",
+        "updated": "2026-01-03T02:05:00Z",
+        "link": "https://www.zotero.org/users/17/items/CDEF2346"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "add": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17",
+        "outcome": "created",
+        "position": 1
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "edit": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17",
+        "outcome": "updated",
+        "position": 1
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "refresh": {
+    "count": 13
+  },
+  "cached": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "publiccollections": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "CDEF2345",
+        "title": "Reading",
+        "parent": "",
+        "link": "https://www.zotero.org/users/17/collections/CDEF2345"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "publicsearch": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  },
+  "publicitem": {
+    "source": "Zotero",
+    "library": "users/17",
+    "status": "ok",
+    "checked": "2026-01-03T02:15:00Z",
+    "next": "",
+    "items": [
+      {
+        "id": "ABCD2345",
+        "version": "3",
+        "title": "Lunar geology",
+        "creators": "Research Lab",
+        "doi": "10.1234/ex",
+        "date": "2026",
+        "updated": "2026-01-03T02:05:00Z",
+        "added": "2026-01-02T01:00:00Z",
+        "journal": "Sky Research",
+        "kind": "journalArticle",
+        "tags": "Reading",
+        "collections": "CDEF2345",
+        "link": "https://www.zotero.org/users/17/items/ABCD2345",
+        "resource": "users/17",
+        "citation": "Research Lab (2026). Lunar geology. Sky Research.",
+        "style": "apa"
+      }
+    ],
+    "summary": [
+      {
+        "source": "Zotero",
+        "library": "users/17",
+        "status": "ok",
+        "checked": "2026-01-03T02:15:00Z",
+        "next": ""
+      }
+    ]
+  }
+}
