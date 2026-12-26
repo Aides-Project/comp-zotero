@@ -46,11 +46,11 @@
       "operation": "search",
       "name": "@l10n:act.search",
       "input": {
-        "query": "$state.query",
         "doi": "$state.doi",
         "tag": "$state.tag",
         "collection": "$state.collection",
-        "start": "$state.start"
+        "start": "$state.start",
+        "search": "$state.query"
       }
     }
   ],

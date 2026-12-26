@@ -51,3 +51,18 @@ test('public, offline and widget paths remain distinct',()=>{
   assert.deepEqual(widget.dataSources[0].input,{})
   assert.deepEqual(nodes(widget.layout).find(x=>x.type==='list').fields,['title','added','id','link'])
 })
+
+test('blank title still loads recent items, DOI and collection filters',()=>{
+  for(const page of [library,published]){
+    const source=page.dataSources.find(r=>r.id==='search')
+    assert.equal(source.input.search,'$state.query')
+    assert.equal(source.input.query,undefined)
+    assert.equal(source.input.collection,'$state.collection')
+    assert.equal(source.input.doi,'$state.doi')
+  }
+  for(const table of [en,zh]) for(const connector of manifest.connectors){
+    const hint=table['connector.'+connector.id+'.resourceHint']
+    assert.match(hint,/users\/123/)
+    assert.match(hint,/groups\/456/)
+  }
+})

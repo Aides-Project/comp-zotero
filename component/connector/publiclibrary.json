@@ -164,11 +164,6 @@
             "maxLength": 20,
             "format": "resource"
           },
-          "query": {
-            "type": "string",
-            "minLength": 0,
-            "maxLength": 512
-          },
           "tag": {
             "type": "string",
             "minLength": 0,
@@ -188,6 +183,11 @@
             "type": "string",
             "minLength": 0,
             "maxLength": 7
+          },
+          "search": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 512
           }
         },
         "required": [],

@@ -77,5 +77,7 @@
   "offline.help": "Search the last complete sync for this library. Enable a refresh rule with display, storage, automation and indexing. A stale snapshot may omit recent edits.",
   "offline.error": "Check the local index permission, sync rule and library ID. No network search was attempted.",
   "widget.recent.name": "Recently added",
-  "widget.help": "Snapshot as of the time shown. Open My library for current details."
+  "widget.help": "Snapshot as of the time shown. Open My library for current details.",
+  "connector.zotero.resourceHint": "Select one library. Use users/123 with the numeric user ID from Zotero API Keys, or groups/456 with the group ID from its URL.",
+  "connector.publiclibrary.resourceHint": "Choose one public library. Enter users/123 for the owner’s numeric ID or groups/456 for the group ID in its URL."
 }
