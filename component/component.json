@@ -61,5 +61,41 @@
         "从公开库找这篇论文的 APA 引用。"
       ]
     }
+  ],
+  "views": [
+    {
+      "id": "library",
+      "name": "My library",
+      "entry": "views/library.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    },
+    {
+      "id": "public",
+      "name": "Public library",
+      "entry": "views/public.json",
+      "requires": [
+        "connector:publiclibrary"
+      ]
+    },
+    {
+      "id": "offline",
+      "name": "Offline bibliography",
+      "entry": "views/offline.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "recent",
+      "name": "Recently added",
+      "entry": "widgets/recent.json",
+      "requires": [
+        "connector:zotero"
+      ]
+    }
   ]
 }

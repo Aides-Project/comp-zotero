@@ -1,0 +1,109 @@
+{
+  "presentationVersion": 4,
+  "title": "@l10n:view.offline.name",
+  "accessibility": "@l10n:view.offline.name",
+  "emptyState": "@l10n:empty",
+  "errorState": "@l10n:offline.error",
+  "state": {
+    "localQuery": ""
+  },
+  "dataSources": [],
+  "actions": [
+    {
+      "id": "cached",
+      "operation": "cached",
+      "name": "@l10n:act.cached",
+      "input": {
+        "query": "$state.localQuery"
+      }
+    }
+  ],
+  "layout": [
+    {
+      "type": "binding",
+      "title": "@l10n:binding"
+    },
+    {
+      "type": "text",
+      "text": "@l10n:offline.help"
+    },
+    {
+      "type": "search",
+      "id": "localQuery",
+      "title": "@l10n:field.localQuery",
+      "action": "cached",
+      "required": true
+    },
+    {
+      "type": "button",
+      "action": "cached",
+      "title": "@l10n:act.cached"
+    },
+    {
+      "type": "result",
+      "fields": [
+        "library",
+        "status",
+        "checked"
+      ],
+      "columns": {
+        "library": {
+          "label": "@l10n:field.library"
+        },
+        "status": {
+          "label": "@l10n:field.status"
+        },
+        "checked": {
+          "label": "@l10n:field.checked",
+          "format": "dateTime",
+          "timeZone": "local"
+        }
+      },
+      "action": "cached",
+      "title": "@l10n:act.cached",
+      "itemsKey": "summary"
+    },
+    {
+      "type": "result",
+      "fields": [
+        "title",
+        "creators",
+        "date",
+        "doi",
+        "tags",
+        "id",
+        "link"
+      ],
+      "columns": {
+        "title": {
+          "label": "@l10n:field.title"
+        },
+        "creators": {
+          "label": "@l10n:field.creators"
+        },
+        "date": {
+          "label": "@l10n:field.date"
+        },
+        "doi": {
+          "label": "@l10n:field.doi",
+          "detail": true
+        },
+        "tags": {
+          "label": "@l10n:field.tags",
+          "detail": true
+        },
+        "id": {
+          "label": "@l10n:field.id",
+          "detail": true
+        },
+        "link": {
+          "label": "@l10n:field.link",
+          "detail": true
+        }
+      },
+      "action": "cached",
+      "title": "@l10n:act.cached",
+      "itemsKey": "items"
+    }
+  ]
+}
