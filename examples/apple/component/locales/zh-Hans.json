@@ -1,0 +1,16 @@
+{
+  "component.name": "查词示例",
+  "component.description": "在选定的 Mac 上查词。",
+  "connector.dictionary.name": "系统词典",
+  "view.panel.name": "查词",
+  "panel.accessibility": "输入词语，用选定 Mac 上的系统词典查询释义。",
+  "panel.empty": "未找到释义。",
+  "panel.error": "请检查选定的 Mac 及其词典设置。",
+  "field.term": "词语或短语",
+  "action.lookup": "查询",
+  "field.definition": "释义",
+  "field.match": "系统词典 · 首个匹配",
+  "field.found": "找到匹配",
+  "field.truncated": "释义已截短",
+  "guide.missing": "如果没有匹配结果，请检查选定 Mac 上是否已启用相应词典。"
+}
