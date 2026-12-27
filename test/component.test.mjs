@@ -2,12 +2,12 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import manifest from '../component/component.json' with {type:'json'}
-import connected from '../component/connector/zotero.json' with {type:'json'}
-import anonymous from '../component/connector/publiclibrary.json' with {type:'json'}
+import connected from '../component/connectors/zotero.json' with {type:'json'}
+import anonymous from '../component/connectors/publiclibrary.json' with {type:'json'}
 import fixtures from './fixtures/contracts.json' with {type:'json'}
 
 test('public access cannot obtain a credential or a write operation', () => {
-  assert.equal(manifest.minAidesVersion,'0.8.3')
+  assert.equal(manifest.minAidesVersion,'0.8.6')
   assert.deepEqual(connected.connections,[{id:'zotero',origin:'https://api.zotero.org'}])
   assert.equal(anonymous.connections,undefined)
   assert.deepEqual(anonymous.operations.map(x=>x.id),['publiccollections','publicsearch','publicitem'])

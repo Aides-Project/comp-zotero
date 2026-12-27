@@ -3,7 +3,7 @@
   "id": "zotero",
   "name": "Zotero",
   "version": "1.0.0",
-  "minAidesVersion": "0.8.3",
+  "minAidesVersion": "0.8.6",
   "description": "Browse Zotero libraries, organize journal articles and export source-linked citations.",
   "license": "MIT",
   "keywords": [
@@ -22,12 +22,12 @@
     {
       "id": "zotero",
       "name": "Connected Zotero library",
-      "entry": "connector/zotero.json"
+      "entry": "connectors/zotero.json"
     },
     {
       "id": "publiclibrary",
       "name": "Public Zotero library",
-      "entry": "connector/publiclibrary.json"
+      "entry": "connectors/publiclibrary.json"
     }
   ],
   "skills": [

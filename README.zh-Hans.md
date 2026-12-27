@@ -28,7 +28,7 @@
 
 ## 使用条件 {#requirements}
 
-两端均需 Aides 0.8.3 或更高版本，支持原生展示 4、service 和 sync v1、ecosystemServices v2。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
+两端均需 Aides 0.8.6 或更高版本，支持原生展示 4、service 和 sync v1、ecosystemServices v2。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
 
 ## 权限 {#permissions}
 

@@ -28,7 +28,7 @@ A regular page shows 20 references or 100 collections. For partial results, keep
 
 ## Requirements
 
-Use Aides 0.8.3 or later on both ends with native presentation 4, service and sync v1 and ecosystemServices v2. Live reads and edits need internet access and [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics). Private use also requires an authorized Zotero account. The component has no separate fee. Zotero may charge for optional storage. Large libraries may exceed host transfer or checkpoint limits.
+Use Aides 0.8.6 or later on both ends with native presentation 4, service and sync v1 and ecosystemServices v2. Live reads and edits need internet access and [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics). Private use also requires an authorized Zotero account. The component has no separate fee. Zotero may charge for optional storage. Large libraries may exceed host transfer or checkpoint limits.
 
 ## Permissions
 
