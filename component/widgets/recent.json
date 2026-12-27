@@ -96,5 +96,40 @@
       "text": "@l10n:widget.help"
     }
   ],
-  "target": "library"
+  "target": "library",
+  "size": "medium",
+  "widgetPresentation": {
+    "version": 1,
+    "variants": {
+      "small": {
+        "maxRows": 1
+      },
+      "medium": {
+        "maxRows": 3
+      },
+      "large": {
+        "maxRows": 6
+      }
+    },
+    "sample": {
+      "rows": [
+        {
+          "title": "@l10n:widget.recent.sample.trees.title",
+          "value": "@l10n:widget.recent.sample.trees.added"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.roofs.title",
+          "value": "@l10n:widget.recent.sample.roofs.added"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.canals.title",
+          "value": "@l10n:widget.recent.sample.canals.added"
+        },
+        {
+          "title": "@l10n:widget.recent.sample.shade.title",
+          "value": "@l10n:widget.recent.sample.shade.added"
+        }
+      ]
+    }
+  }
 }

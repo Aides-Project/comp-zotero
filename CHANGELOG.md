@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Added
+
+- Preview Recently added in three sizes with sample paper titles and dates, without reading a Zotero library.
+
+### Upgrade
+
+- Update both the client and server to Aides 0.8.6 or later. Existing library bindings and permissions stay unchanged.
+
 ## 1.0.0
 
 ### Added

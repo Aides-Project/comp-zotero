@@ -11,6 +11,7 @@ Find a paper in a public, personal or group Zotero library, copy its formatted r
 - Filter by collection, title or creator, DOI and exact tag. Expand an item to check its key, date, version and source. Request APA, Chicago notes and bibliography, MLA, IEEE, Vancouver, BibTeX or RIS. The export is copyable text with no automatic file write.
 - Create one or two journal articles. The author box stores a single literal name. Edit an existing title, publication date or journal, or add or remove one collection and one tag while preserving the others.
 - Use separately authorized controls for notes and attachment metadata. The Recently added widget shows up to five titles with dates and opens My library.
+- In **Edit widgets**, preview **Recently added** in small, medium or large. The titles and dates are fictional. Previewing never reads your library. New widgets default to medium.
 - Search the last complete bibliography sync locally. Notes and attachment contents stay out of the index.
 
 ## Getting started
@@ -28,7 +29,7 @@ A regular page shows 20 references or 100 collections. For partial results, keep
 
 ## Requirements
 
-Use Aides 0.8.6 or later on both ends with native presentation 4, service and sync v1 and ecosystemServices v2. Live reads and edits need internet access and [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics). Private use also requires an authorized Zotero account. The component has no separate fee. Zotero may charge for optional storage. Large libraries may exceed host transfer or checkpoint limits.
+Use Aides 0.8.6 or later on both ends with native presentation 4, service, sync and widgetPresentation v1 and ecosystemServices v2. Live reads and edits need internet access and [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics). Private use also requires an authorized Zotero account. The component has no separate fee. Zotero may charge for optional storage. Large libraries may exceed host transfer or checkpoint limits.
 
 ## Permissions
 
@@ -40,6 +41,8 @@ Use Aides 0.8.6 or later on both ends with native presentation 4, service and sy
 ## Development
 
 Use Node.js 24.12 or later. Set AIDES_COMPONENT_CLI to the absolute path of cli/index.mts in the [pinned tools checkout](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020). Use the CLI and SDK from that same revision. Test host changes in isolation. Only component/ enters the archive.
+
+The pinned tools cover the published package. For the unreleased source, use a matching CLI and SDK checkout that supports connectors/ and widgetPresentation v1.
 
 ~~~sh
 node "$AIDES_COMPONENT_CLI" inspect

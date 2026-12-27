@@ -66,3 +66,22 @@ test('blank title still loads recent items, DOI and collection filters',()=>{
     assert.match(hint,/groups\/456/)
   }
 })
+
+test('Recently added previews use localized sample titles and dates only',()=>{
+  const {size,widgetPresentation,...live}=read('widgets/recent.json')
+  assert.equal(size,'medium')
+  assert.equal(widgetPresentation.version,1)
+  assert.deepEqual(widgetPresentation.variants,{small:{maxRows:1},medium:{maxRows:3},large:{maxRows:6}})
+  const {rows}=widgetPresentation.sample
+  assert.equal(rows.length,4)
+  for(const row of rows){
+    assert.deepEqual(Object.keys(row).sort(),['title','value'])
+    assert.match(row.title,/^@l10n:widget\.recent\.sample\.\w+\.title$/)
+    assert.equal(row.value,row.title.replace(/\.title$/,'.added'))
+    assert.match(en[row.value.slice(6)],/^[A-Z][a-z]{2} \d{1,2}$/)
+    assert.match(zh[row.value.slice(6)],/^\d{1,2}月\d{1,2}日$/)
+  }
+  for(const table of [en,zh]) assert.equal(new Set(rows.map(r=>table[r.title.slice(6)])).size,rows.length)
+  assert.doesNotMatch(JSON.stringify(live),/widget\.recent\.sample\./)
+  assert.deepEqual(live.dataSources.map(s=>s.operation),['search'])
+})

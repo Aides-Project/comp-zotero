@@ -11,6 +11,7 @@
 - 按分类、题名或作者、DOI 和精确标签检索。展开条目核对条目键、日期、版本及来源。支持 APA、Chicago 注释与书目、MLA、IEEE、Vancouver、BibTeX、RIS。导出结果可复制，不自动写入文件。
 - 一次新增一至两篇期刊论文。作者栏按单个完整名称保存。可修改已有条目的题名、出版日期或期刊，也可加入或移除一个分类和一个标签，不影响其他内容。
 - 单独授权后可查看笔记及附件元数据。“最近加入”小组件显示最多五条文献的题名和日期，可点回“我的文献库”。
+- 在“编辑小组件”里预览“最近加入”的小、中、大三种尺寸。示例题名和日期均为虚构，预览不会读取文献库。新添加的小组件默认为中号。
 - “离线书目”只检索上次完整同步的书目，不索引笔记或附件内容。
 
 ## 开始使用 {#getting-started}
@@ -28,7 +29,7 @@
 
 ## 使用条件 {#requirements}
 
-两端均需 Aides 0.8.6 或更高版本，支持原生展示 4、service 和 sync v1、ecosystemServices v2。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
+两端均需 Aides 0.8.6 或更高版本，支持原生展示 4、service、sync 和 widgetPresentation v1、ecosystemServices v2。实时操作需联网使用 [Zotero Web API v3](https://www.zotero.org/support/dev/web_api/v3/basics)。私有库需获准的 Zotero 账户。组件不单独收费，可选存储可能由 Zotero 收费。大库可能超过宿主传输或检查点限制。
 
 ## 权限 {#permissions}
 
@@ -39,7 +40,7 @@
 
 ## 开发 {#development}
 
-使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。按[英文开发步骤](README.md#development)执行检查、测试、双语预览、打包与验包。仅 component/ 进入归档。在隔离工作区验证安装、撤权、回退和移除。
+使用 Node.js 24.12 或更高版本。将 AIDES_COMPONENT_CLI 设为[固定版本工具](https://github.com/Aides-Project/components/tree/62a415fbe88026cf3556d43ffaf778fe7aac7020)中 cli/index.mts 的绝对路径，CLI 和 SDK 使用同一版本。固定版本工具适用于已发布包。验证未发布的源码时，使用支持 connectors/ 和 widgetPresentation v1 的同版 CLI 和 SDK。按[英文开发步骤](README.md#development)执行检查、测试、双语预览、打包与验包。仅 component/ 进入归档。在隔离工作区验证安装、撤权、回退和移除。
 
 ## 贡献 {#contributing}
 
